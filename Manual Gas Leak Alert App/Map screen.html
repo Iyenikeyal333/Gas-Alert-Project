@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Map screen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <script src="script.js"></script>
+    <a href="index.html">Home Page</a>
+     <a href="Alert screen.html">Alert Page</a>
+    <a href="safety screen.html">Safety Screen</a>
+    <!-- MAP SCREEN -->
+  <section id="mapScreen" class="screen map-screen active">
+
+    <h1>Danger Zone</h1>
+
+    <div class="map-box">
+
+      <div class="radius"></div>
+
+      <div class="marker">📍</div>
+
+    </div>
+
+    <p class="danger-text">
+      You are within 200m radius
+    </p>
+
+    <button class="back-btn" onclick="openScreen('homeScreen')">
+      Back Home
+    </button>
+
+  </section>
+</body>
+</html>

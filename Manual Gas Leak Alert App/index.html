@@ -1,0 +1,50 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manual Gas Leak Alert App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <script src="script.js"></script>
+    <a href="Alert screen.html">Alert Page</a>
+    <a href="Incoming Alert screen.html">Incoming Alert Page</a>
+    <a href="Map screen.html">Map Page</a>
+    <a href="safety screen.html">Safety Screen</a>
+
+  <!-- HOME SCREEN -->
+  <section id="homeScreen" class="screen active">
+
+    <div class="top">
+      <h1>Gas Alert</h1>
+      <p>Stay Safe</p>
+    </div>
+
+    <div class="alert-circle" onclick="openScreen('alertSentScreen')">
+      <span>🚨</span>
+      <h2>Report Gas Leak</h2>
+    </div>
+
+    <div class="bottom-buttons">
+      <button class="secondary-btn" onclick="callEmergency()">
+        📞 Call Emergency
+      </button>
+
+      <button class="secondary-btn" onclick="openScreen('safetyScreen')">
+        📋 Safety Tips
+      </button>
+    </div>
+
+  </section>
+
+  <!-- Alarm Sound -->
+  <audio id="alarmSound" loop>
+    <source src="freesound_community-emergency-alarm-69780.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

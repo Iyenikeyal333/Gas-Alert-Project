@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Incoming Alert screen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <script src="script.js"></script>
+    <a href="index.html">Home Page</a>
+    <a href="Map screen.html">Map Page</a>
+    <!-- INCOMING ALERT SCREEN -->
+  <section id="incomingAlertScreen" class="screen incoming-alert-screen active">
+
+    <div class="blink"></div>
+
+    <div class="incoming-content">
+
+      <h1>🚨 GAS LEAK NEARBY!</h1>
+
+      <p>Evacuate immediately</p>
+
+      <button class="confirm-btn" onclick="confirmLeak()">
+        ✅ Confirm Leak
+      </button>
+
+      <button class="false-btn" onclick="falseAlert()">
+        ❌ False Alert
+      </button>
+
+      <button class="stop-btn" onclick="stopAlarm()">
+        ⛔ STOP ALARM
+      </button>
+
+    </div>
+
+  </section>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alert screen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <script src="script.js"></script>
+    <a href="index.html">Home Page</a>
+    <a href="Incoming Alert screen.html">Incoming Alert Page</a>
+    <a href="Map screen.html">Map Page</a>
+    <!-- ALERT SENT SCREEN -->
+  <section id="alertSentScreen" class="screen active">
+
+    <div class="alert-card">
+
+      <div class="warning-icon">⚠️</div>
+
+      <h2>Alert Sent Successfully</h2>
+
+      <p>Nearby users are being notified</p>
+
+      <div class="location-card">
+        <h3>📍 Chennai</h3>
+
+        <button class="primary-btn" onclick="openScreen('mapScreen')">
+          View Map
+        </button>
+      </div>
+
+      <button class="back-btn" onclick="openScreen('incomingAlertScreen')">
+        Simulate Incoming Alert
+      </button>
+
+    </div>
+
+  </section>
+
+</body>
+</html>
